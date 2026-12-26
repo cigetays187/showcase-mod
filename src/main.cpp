@@ -27,10 +27,10 @@ class $modify(ShowcasePlayLayer, PlayLayer) {
         std::array<int, 6> stats{};
     };
 
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
+        bool init(GJGameLevel* level, bool dontCreateObjects) {
         s_mode = Mode::Off;
         s_showcase = false;
-        return PlayLayer::init(level, useReplay, dontCreateObjects);
+                return PlayLayer::init(level, dontCreateObjects);
     }
 
     std::array<int, 6> readProgress() {
