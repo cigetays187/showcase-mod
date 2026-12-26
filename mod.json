@@ -1,0 +1,26 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "benim.showcase",
+    "name": "Showcase Mode",
+    "version": "v1.1.0",
+    "developer": "benim",
+    "description": "Showcase, makro botu ve kayit testi. Ilerleme kaydedilmez.",
+    "settings": {
+        "noclip": {
+            "type": "bool",
+            "name": "Showcase sirasinda olumsuzluk (noclip)",
+            "default": true
+        },
+        "bot-offset": {
+            "type": "int",
+            "name": "Bot zamanlama ayari (tick)",
+            "default": 0,
+            "min": -5,
+            "max": 5
+        }
+    }
+}
